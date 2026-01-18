@@ -1,0 +1,20 @@
+
+
+api:
+ 
+  base_url: "https://semantic-brandea-banao-dc049ed0.koyeb.app"
+  endpoints:
+    register: "/register"
+    login: "/login"
+    virtual_service: "/api/virtualservice"
+    
+user:
+ 
+  username: "candidate_user_01" 
+  password: "securePassword123!"
+
+test_data:
+ 
+  target_vs_name: "backend-vs-t1r_1000-1"
+  
+  parallel_execution_count: 2
